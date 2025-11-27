@@ -1,6 +1,6 @@
 # Cosmos to Azure SQL Migration Function
 
-1. This Azure Function migrates all documents from a Cosmos DB *Products* container into Azure SQL tables.  
+1. The Azure Function migrates all documents from a Cosmos DB *Products* container into Azure SQL tables.  
 2. The function reads Cosmos documents using continuation tokens to handle large datasets safely.  
 3. Each product document is inserted into the SQL **Products** table (id, name, price, category).  
 4. If a product contains a `tags` array, each tag is inserted into a **ProductTags** child table.  
